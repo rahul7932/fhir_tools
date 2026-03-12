@@ -1,0 +1,4 @@
+fhir.resources>=8.0.0
+
+[dev]
+pytest>=7.0.0
